@@ -1,0 +1,13 @@
+{
+  "name": "bbc-breakfast-forum-nomination",
+  "version": "1.0.0",
+  "description": "Church nomination form and admin export for BBC Breakfast Forum 2.0",
+  "private": true,
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.14.0"
+  }
+}
